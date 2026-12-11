@@ -4,7 +4,6 @@
 
 纯 C# / WPF 手写，**没有 XAML、没有 NuGet 依赖**，用系统自带的 `csc.exe` 编译成两个小 exe（各 ~170 KB），不需要装 .NET SDK、不需要 Visual Studio。
 
-![整屏效果](docs/01-desktop.png)
 
 ## 它长什么样
 
