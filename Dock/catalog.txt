@@ -1,0 +1,143 @@
+﻿办公	Adobe Acrobat DC	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Adobe Acrobat DC.lnk
+办公	Bandizip	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Bandizip\Bandizip.lnk
+办公	Excel	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Excel.lnk
+办公	Microsoft To Do	uwp:Microsoft.Todos_8wekyb3d8bbwe!App
+办公	Microsoft Whiteboard	uwp:Microsoft.Whiteboard_8wekyb3d8bbwe!Whiteboard
+办公	Office 语言首选项	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Microsoft Office 工具\Office 语言首选项.lnk
+办公	OneNote	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\OneNote.lnk
+办公	OneNote for Windows 10	uwp:Microsoft.Office.OneNote_8wekyb3d8bbwe!microsoft.onenoteim
+办公	PDF	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\PDF.lnk
+办公	Power Automate	uwp:Microsoft.PowerAutomateDesktop_8wekyb3d8bbwe!PAD.Console
+办公	PowerPoint	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\PowerPoint.lnk
+办公	Sticky Notes (new)	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Sticky Notes (new).lnk
+办公	Typora	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Typora\Typora.lnk
+办公	Word	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Word.lnk
+办公	WorkBuddy	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\WorkBuddy.lnk
+办公	便笺	uwp:Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App
+开发	Command Prompt	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\System Tools\Command Prompt.lnk
+开发	DeepSeek Harness	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\DeepSeek Harness.lnk
+开发	Git Bash	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Git\Git Bash.lnk
+开发	Git CMD	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Git\Git CMD.lnk
+开发	Git GUI	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Git\Git GUI.lnk
+开发	IDLE (Python 3.11 64-bit)	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.11\IDLE (Python 3.11 64-bit).lnk
+开发	Navicat Premium 15	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\PremiumSoft\Navicat Premium 15.lnk
+开发	nvm	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\NVM for Windows\nvm.lnk
+开发	Orca	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Orca.lnk
+开发	Python (command line)	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Python 2.7\Python (command line).lnk
+开发	Python 3.11 (64-bit)	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.11\Python 3.11 (64-bit).lnk
+开发	SuperCollider-3.14.1	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\SuperCollider\SuperCollider-3.14.1.lnk
+开发	vctl 的命令提示符	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\VMware\vctl 的命令提示符.lnk
+开发	Visual Studio Code	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Visual Studio Code\Visual Studio Code.lnk
+开发	VMware Workstation 16 Player	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\VMware\VMware Workstation 16 Player.lnk
+开发	VMware Workstation Pro	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\VMware\VMware Workstation Pro.lnk
+开发	WebStorm 2021.3.1	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\JetBrains\WebStorm 2021.3.1.lnk
+开发	Windows PowerShell	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Windows PowerShell\Windows PowerShell.lnk
+开发	Windows PowerShell ISE	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Windows PowerShell\Windows PowerShell ISE.lnk
+开发	日历	uwp:microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.calendar
+开发	微信开发者工具	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\微信开发者工具\微信开发者工具.lnk
+开发	虚拟网络编辑器	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\VMware\虚拟网络编辑器.lnk
+开发	邮件	uwp:microsoft.windowscommunicationsapps_8wekyb3d8bbwe!microsoft.windowslive.mail
+开发	终端	uwp:Microsoft.WindowsTerminal_8wekyb3d8bbwe!App
+设计	Adobe Creative Cloud	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Adobe Creative Cloud.lnk
+设计	Adobe Photoshop 2023	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Adobe Photoshop 2023.lnk
+设计	Axure RP 9	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Axure\Axure RP 9.lnk
+设计	AxureRP安装	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\AxureRP安装.lnk
+设计	Blender 4.5	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Blender\Blender 4.5.lnk
+设计	Infinite Canvas	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Infinite Canvas\Infinite Canvas.lnk
+设计	Notification Manager for Adobe Creative Cloud	uwp:AdobeNotificationClient_enpm4xejd91yc!CreativeCloud
+设计	OOOSplat	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\OOOSplat.lnk
+设计	截图工具	uwp:Microsoft.ScreenSketch_8wekyb3d8bbwe!App
+影音	LibreTV	C:\Users\king\Desktop\LibreTV.lnk
+影音	Microsoft Clipchamp	uwp:Clipchamp.Clipchamp_yxz26nhyzhsrt!App
+影音	QQ音乐	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\腾讯软件\QQ音乐\QQ音乐.lnk
+影音	录音机	uwp:Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe!App
+影音	听歌识曲	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\腾讯软件\QQ音乐\听歌识曲.lnk
+影音	相机	uwp:Microsoft.WindowsCamera_8wekyb3d8bbwe!App
+影音	照片	uwp:Microsoft.OneDrive.Photos_8wekyb3d8bbwe!OneDrive.App
+网络	Clash Verge	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Clash Verge.lnk
+网络	Google Chrome	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Google Chrome.lnk
+网络	Microsoft Edge	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Microsoft Edge.lnk
+网络	Microsoft News	uwp:Microsoft.BingNews_8wekyb3d8bbwe!AppexNews
+网络	OneDrive	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\OneDrive.lnk
+网络	QQ	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\腾讯软件\QQ\QQ.lnk
+网络	QQExtension	uwp:QQExtension_mgek679tqnc4e!QQExtension.Menu
+网络	WireGuard	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\WireGuard.lnk
+网络	豆包	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\豆包.lnk
+网络	腾讯会议	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\腾讯会议.lnk
+网络	微信	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\微信\微信.lnk
+工具	Character Map	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories\System Tools\Character Map.lnk
+工具	RX文件管理器	uwp:36186RuoFan.RXBeta_q3e6crc0w375t!App
+工具	Snipaste	uwp:45479liulios.17062D84F7C46_p7pnf6hceqser!Snipaste
+工具	SnoreToast	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\SnoreToast.lnk
+工具	Steps Recorder	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories\Steps Recorder.lnk
+工具	TranslucentTB	uwp:28017CharlesMilette.TranslucentTB_v826wp6bftszj!TranslucentTB
+工具	Windows Fax and Scan	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories\Windows Fax and Scan.lnk
+工具	Wordpad	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories\Wordpad.lnk
+工具	XPS Viewer	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories\XPS Viewer.lnk
+工具	画图	uwp:Microsoft.Paint_8wekyb3d8bbwe!App
+工具	画图 3D	uwp:Microsoft.MSPaint_8wekyb3d8bbwe!Microsoft.MSPaint
+工具	计算器	uwp:Microsoft.WindowsCalculator_8wekyb3d8bbwe!App
+工具	记事本	uwp:Microsoft.WindowsNotepad_8wekyb3d8bbwe!App
+工具	时钟	uwp:Microsoft.WindowsAlarms_8wekyb3d8bbwe!App
+工具	文件资源管理器	uwp:Microsoft.Windows.Explorer
+系统	Administrative Tools	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Administrative Tools.lnk
+系统	Component Services	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Component Services.lnk
+系统	Cortana	uwp:Microsoft.549981C3F5F10_8wekyb3d8bbwe!App
+系统	dfrgui	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\dfrgui.lnk
+系统	Disk Cleanup	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Disk Cleanup.lnk
+系统	HP	uwp:AD2F1837.myHP_v10z8vjag6ke6!App
+系统	HP Inc. Energy Star	uwp:AD2F1837.HPInc.EnergyStar_v10z8vjag6ke6!App
+系统	HP PC Hardware Diagnostics Windows	uwp:AD2F1837.HPPCHardwareDiagnosticsWindows_v10z8vjag6ke6!HPPCHardwareDiagnosticsWindows
+系统	HP PC Privacy Settings	uwp:AD2F1837.HPPrivacySettings_v10z8vjag6ke6!App
+系统	HP Smart	uwp:AD2F1837.HPPrinterControl_v10z8vjag6ke6!AD2F1837.HPPrinterControl
+系统	HP System Event Utility	uwp:AD2F1837.HPSystemEventUtility_v10z8vjag6ke6!AD2F1837.HPSystemEventUtility
+系统	Hyper-V 管理器	uwp:Microsoft.AutoGenerated.{5ACA6C06-DEFD-779A-E6FC-878D665D9833}
+系统	Intel® Optane™ Memory and Storage Management	uwp:AppUp.IntelOptaneMemoryandStorageManagement_8j3eq9eme6ctt!App
+系统	iSCSI Initiator	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\iSCSI Initiator.lnk
+系统	LiveCaptions	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessibility\LiveCaptions.lnk
+系统	Magnify	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessibility\Magnify.lnk
+系统	Memory Diagnostics Tool	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Memory Diagnostics Tool.lnk
+系统	Microsoft Store	uwp:Microsoft.WindowsStore_8wekyb3d8bbwe!App
+系统	Narrator	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessibility\Narrator.lnk
+系统	NVIDIA Control Panel	uwp:NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+系统	ODBC Data Sources (32-bit)	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\ODBC Data Sources (32-bit).lnk
+系统	OMEN Audio Control	uwp:AD2F1837.OMENAudioControl_v10z8vjag6ke6!App
+系统	OMEN Gaming Hub	uwp:AD2F1837.OMENCommandCenter_v10z8vjag6ke6!AD2F1837.OMENCommandCenter
+系统	OMEN Light Studio	uwp:AD2F1837.OMENLightStudio_v10z8vjag6ke6!AD2F1837.OMENLightStudio
+系统	On-Screen Keyboard	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessibility\On-Screen Keyboard.lnk
+系统	Print Management	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Print Management.lnk
+系统	RecoveryDrive	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\RecoveryDrive.lnk
+系统	Registry Editor	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Registry Editor.lnk
+系统	Security Configuration Management	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Security Configuration Management.lnk
+系统	services	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\services.lnk
+系统	Speech Recognition	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Accessibility\Speech Recognition.lnk
+系统	System Configuration	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\System Configuration.lnk
+系统	System Information	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\System Information.lnk
+系统	VMCreate	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\VMCreate.lnk
+系统	VoiceAccess	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessibility\VoiceAccess.lnk
+系统	Windows Defender Firewall with Advanced Security	C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Administrative Tools\Windows Defender Firewall with Advanced Security.lnk
+系统	Windows 安全中心	uwp:Microsoft.SecHealthUI_8wekyb3d8bbwe!SecHealthUI
+系统	Windows 备份	uwp:MicrosoftWindows.Client.CBS_cw5n1h2txyewy!WindowsBackup
+系统	Windows 工具	uwp:Microsoft.Windows.AdministrativeTools
+系统	Windows 语音识别	uwp:Microsoft.AutoGenerated.{EC1C7079-B054-693D-AF3D-0BAC7A87DBA3}
+系统	本地安全策略	uwp:Microsoft.AutoGenerated.{59C53B9F-8C05-CE7D-3F33-F762FAF86526}
+系统	电脑管家	uwp:Microsoft.MicrosoftPCManager_8wekyb3d8bbwe!App
+系统	惠普管家 (HP Support Assistant)	uwp:AD2F1837.HPSupportAssistant_v10z8vjag6ke6!AD2F1837.HPSupportAssistant
+系统	惠普闪传	uwp:AD2F1837.HPQuickDrop_v10z8vjag6ke6!App
+系统	混合现实门户	uwp:Microsoft.MixedReality.Portal_8wekyb3d8bbwe!App
+系统	计算机管理	uwp:Microsoft.AutoGenerated.{989E8F05-5DED-CDC3-299F-F21376A7DEAB}
+系统	控制面板	uwp:Microsoft.Windows.ControlPanel
+系统	任务管理器	uwp:Microsoft.AutoGenerated.{5E8FC15D-96C5-8C7D-B1AF-2757B67E4C6D}
+系统	任务计划程序	uwp:Microsoft.AutoGenerated.{78016EAF-FAFF-4BD8-4884-2C8250D2671E}
+系统	设置	uwp:windows.immersivecontrolpanel_cw5n1h2txyewy!microsoft.windows.immersivecontrolpanel
+系统	事件查看器	uwp:Microsoft.AutoGenerated.{4AB0E8D6-94A9-84BA-B051-FE8D294BD68C}
+系统	手机连接	uwp:Microsoft.YourPhone_8wekyb3d8bbwe!App
+系统	提示	uwp:Microsoft.Getstarted_8wekyb3d8bbwe!App
+系统	性能监视器	uwp:Microsoft.AutoGenerated.{693A7C49-B19D-9E69-556A-06CB01C234C2}
+系统	英特尔® 显卡控制中心	uwp:AppUp.IntelGraphicsExperience_8j3eq9eme6ctt!App
+系统	远程桌面连接	uwp:Microsoft.Windows.RemoteDesktop
+系统	资源监视器	uwp:Microsoft.AutoGenerated.{8B5B34DF-CB74-294D-5DE2-53C565924C57}
+游戏	Steam	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Steam\Steam.lnk
+游戏	Wallpaper Engine：壁纸引擎	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Steam\Wallpaper Engine：壁纸引擎.url
+游戏	Xbox	uwp:Microsoft.GamingApp_8wekyb3d8bbwe!Microsoft.Xbox.App
+游戏	虚拟桌宠模拟器	C:\Users\king\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Steam\虚拟桌宠模拟器.url
